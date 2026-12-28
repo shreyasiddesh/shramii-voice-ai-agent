@@ -1,0 +1,22 @@
+digraph G {
+  rankdir=TB; nodesep=0.45; ranksep=0.45; bgcolor=white; pad=0.3;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=12, fillcolor="#eef4fb", color="#1f5f99"];
+  edge [fontname="Helvetica", fontsize=10, color="#555555"];
+  start [label="Start: 10 visits for tomorrow", shape=oval];
+  next  [label="next_visit\ntake one visit from the queue"];
+  call  [label="CALLING AGENT\nPress 1 / 2 / 3\nwrong key (3 tries), no answer (1 retry)"];
+  detail[label="DETAIL AGENT\nproblem, landmark, time -> JSON\nsafety and opt-out checks first"];
+  rag   [label="FAQ + price list (retrieval)\nunknown question -> human", fillcolor="#f3f3f3"];
+  rec   [label="record\nsave transcript + JSON"];
+  dec   [label="DECISION AGENT\nbuild schedule, fill free slots\nfrom waiting list, one-line reason"];
+  human [label="HUMAN HANDOFF\ngraph pauses (interrupt)\nreviewer: keep / confirm / release", fillcolor="#fdf0dc", color="#b36b00"];
+  end   [label="Final schedule", shape=oval];
+  pg    [label="PostgreSQL", shape=cylinder, fillcolor="#e8f6e8", color="#2e7d32"];
+  mg    [label="MongoDB", shape=cylinder, fillcolor="#e8f6e8", color="#2e7d32"];
+  start -> next; next -> call [label="visit left"]; next -> dec [label="queue empty"];
+  call -> detail [label="confirm / reschedule"]; call -> rec [label="cancel / wrong key / no answer"];
+  detail -> rec; detail -> rag [dir=both, style=dashed, label="customer question"];
+  rec -> next [constraint=false];
+  dec -> human [label="unclear or urgent"]; dec -> end [label="nothing to review"]; human -> end;
+  call -> pg [style=dotted, label="call responses"]; rec -> mg [style=dotted]; dec -> pg [style=dotted, label="schedule"]; dec -> mg [style=dotted, label="decision logs"];
+}

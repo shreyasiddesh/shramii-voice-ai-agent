@@ -1,0 +1,17 @@
+digraph G {
+  rankdir=LR; nodesep=0.45; ranksep=0.6; bgcolor=white;
+  node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=19, fillcolor="#eef4fb", color="#1f5f99"];
+  edge [fontname="Helvetica", fontsize=16, color="#555555"];
+  book [label="Existing booking\nplatform"];
+  api  [label="Voice agent service\n(web API + LangGraph worker)"];
+  q    [label="Job queue\nretries, dead letters"];
+  tel  [label="Telephony provider\n(Twilio / Exotel)"];
+  cust [label="Customer", shape=oval];
+  db   [label="PostgreSQL + MongoDB", shape=cylinder, fillcolor="#e8f6e8", color="#2e7d32"];
+  desk [label="Human review\nscreen", fillcolor="#fdf0dc", color="#b36b00"];
+  book -> api [label="visits (nightly pull,\nchange webhooks)"];
+  api -> book [label="schedule updates"];
+  api -> q -> tel [label="place call"]; tel -> cust [dir=both, label="voice / keys"];
+  tel -> api [label="status, key, recording\nwebhooks"];
+  api -> db [dir=both]; api -> desk [label="handoff"]; desk -> api [label="decision"];
+}

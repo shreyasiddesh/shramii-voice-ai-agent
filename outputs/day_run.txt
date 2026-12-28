@@ -1,0 +1,141 @@
+Model provider: rules
+
+   [C01] agent   : Hello Asha Rao, this is your appliance repair service. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C01] customer: (pressed 1)
+   [C01] agent   : Thank you. Your visit is noted. I have a few quick questions.
+   [C01] agent   : What problem is the appliance having?
+   [C01] customer: Do you accept UPI payment?
+   [C01] agent   : You can pay by UPI, cash or card after the work is done. What problem is the appliance having?
+   [C01] customer: The washing machine is not draining water
+   [C01] agent   : Please tell me a landmark near your address.
+   [C01] customer: Near the SBI ATM on 2nd Cross
+   [C01] agent   : Which time do you prefer: 9 to 11, 11 to 1, 2 to 4, or 4 to 6?
+   [C01] customer: 9 to 11 in the morning
+   [C01] agent   : Noted: 29 December, 9 to 11 am. Thank you.
+   [C02] agent   : Hello Ravi Kumar, this is your appliance repair service. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C02] customer: (pressed 1)
+   [C02] agent   : Thank you. Your visit is noted. I have a few quick questions.
+   [C02] agent   : What problem is the appliance having?
+   [C02] customer: रिपेयर में कितना खर्च होगा?
+   [C02] agent   : I do not have that information. I will ask a team member to call you with the answer. What problem is the appliance having?
+   [C02] customer: फ्रिज ठंडा नहीं कर रहा है
+   [C02] agent   : Please tell me a landmark near your address.
+   [C02] customer: हनुमान मंदिर के पास
+   [C02] agent   : Which time do you prefer: 9 to 11, 11 to 1, 2 to 4, or 4 to 6?
+   [C02] customer: सुबह नौ बजे
+   [C02] agent   : Noted: 29 December, 9 to 11 am. Thank you.
+   [C03] agent   : Hello Meena Iyer, this is your appliance repair service. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C03] customer: (pressed 2)
+   [C03] agent   : Your visit is cancelled. Thank you for telling us.
+   [C04] agent   : Hello John Mathew, this is your appliance repair service. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C04] customer: (pressed 7)
+   [C04] agent   : Sorry, 7 is not an option. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C04] customer: (pressed 7)
+   [C04] agent   : Sorry, 7 is not an option. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C04] customer: (pressed 7)
+   [C04] agent   : Sorry, I could not understand. A team member will call you.
+   [C05] agent   : Hello Priya Nair, this is your appliance repair service. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C05] customer: (no answer)
+   [C05] agent   : (Calling again) Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C05] customer: (no answer)
+   [C06] agent   : Hello Sanjay Gupta, this is your appliance repair service. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C06] customer: (pressed 1)
+   [C06] agent   : Thank you. Your visit is noted. I have a few quick questions.
+   [C06] agent   : What problem is the appliance having?
+   [C06] customer: Actually, I will not be home
+   [C06] agent   : Understood, we will not send the technician yet. A team member will arrange a new time.
+   [C07] agent   : Hello Farah Khan, this is your appliance repair service. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C07] customer: (pressed 3)
+   [C07] agent   : Sure, let us find a new time.
+   [C07] agent   : What problem is the appliance having?
+   [C07] customer: AC is not cooling
+   [C07] agent   : Please tell me a landmark near your address.
+   [C07] customer: Opposite the city library
+   [C07] agent   : Which time do you prefer: 9 to 11, 11 to 1, 2 to 4, or 4 to 6?
+   [C07] customer: Come sometime after lunch, maybe
+   [C07] agent   : Shall I book 2 to 4 pm? Please say yes or no.
+   [C07] customer: not sure
+   [C07] agent   : No problem. A team member will call you to fix the time.
+   [C08] agent   : Hello Deepak Shetty, this is your appliance repair service. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C08] customer: (pressed 1)
+   [C08] agent   : Thank you. Your visit is noted. I have a few quick questions.
+   [C08] agent   : What problem is the appliance having?
+   [C08] customer: There is a burning smell from the fridge
+   [C08] agent   : Please switch off the appliance, unplug it only if it is safe, and do not use it. A team member will call you right away.
+   [C09] agent   : Hello Lakshmi Devi, this is your appliance repair service. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C09] customer: (pressed 3)
+   [C09] agent   : Sure, let us find a new time.
+   [C09] agent   : What problem is the appliance having?
+   [C09] customer: AC is leaking water
+   [C09] agent   : Please tell me a landmark near your address.
+   [C09] customer: Behind the metro station
+   [C09] agent   : Which time do you prefer: 9 to 11, 11 to 1, 2 to 4, or 4 to 6?
+   [C09] customer: Tomorrow 9 to 11
+   [C09] agent   : Sorry, 9 to 11 am is full. Available: 2 to 4 pm, or 4 to 6 pm. Which one?
+   [C09] customer: 2 to 4
+   [C09] agent   : Noted: 29 December, 2 to 4 pm. Thank you.
+   [C10] agent   : Hello Arjun Menon, this is your appliance repair service. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.
+   [C10] customer: (pressed 1)
+   [C10] agent   : Thank you. Your visit is noted. I have a few quick questions.
+   [C10] agent   : What problem is the appliance having?
+   [C10] customer: Do not call me again
+   [C10] agent   : Understood. We will not call you again.
+   [C11] agent   : Hello Neha Joshi, a repair slot opened tomorrow, 9 to 11 am. Press 1 to accept or 2 to decline.
+   [C11] customer: (pressed 1)
+   [C11] agent   : Your visit is booked. Thank you.
+   [C12] agent   : Hello Vikram Singh, a repair slot opened tomorrow, 4 to 6 pm. Press 1 to accept or 2 to decline.
+   [C12] customer: (pressed 2)
+   [C14] agent   : Hello Rahul Bose, a repair slot opened tomorrow, 4 to 6 pm. Press 1 to accept or 2 to decline.
+   [C14] customer: (pressed 1)
+   [C14] agent   : Your visit is booked. Thank you.
+
+=== Decisions ===
+auto  C01 confirmed                 Customer chose the time already booked
+auto  C02 confirmed                 Customer chose the time already booked
+HUMAN C02 answer_question           Question not in the FAQ: रिपेयर में कितना खर्च होगा?
+auto  C03 cancelled                 Customer cancelled, so the slot is freed
+HUMAN C04 on_hold                   Three invalid key presses: phone menu is not working for this customer
+HUMAN C05 on_hold                   No answer after two attempts: visit is unconfirmed
+HUMAN C06 on_hold                   Said they will not be home: technician is not sent until a new time is agreed
+HUMAN C07 on_hold                   Preferred time is still vague after one follow-up
+HUMAN C08 on_hold                   Safety risk reported (burning, smoke, spark or gas): a person must call now
+auto  C09 rescheduled               Moved to 2 to 4 pm on 29 Dec at customer request
+HUMAN C10 on_hold                   Customer asked not to be called again: confirm by message, never by phone
+auto  C11 filled_from_waiting_list  Filled a free slot from waiting list (priority 1)
+auto  C12 offer_not_accepted        Waiting-list offer ended as cancel; trying the next customer
+auto  C14 filled_from_waiting_list  Filled a free slot from waiting list (priority 4)
+
+=== Graph paused for a human: 7 cases ===
+  [urgent] C08 V08: Safety risk reported (burning, smoke, spark or gas): a person must call now
+  [normal] C02 V02: Question not in the FAQ: रिपेयर में कितना खर्च होगा?
+  [normal] C04 V04: Three invalid key presses: phone menu is not working for this customer
+  [normal] C05 V05: No answer after two attempts: visit is unconfirmed
+  [normal] C06 V06: Said they will not be home: technician is not sent until a new time is agreed
+  [normal] C07 V07: Preferred time is still vague after one follow-up
+  [normal] C10 V10: Customer asked not to be called again: confirm by message, never by phone
+
+Human reviewer replies: {'V06': 'release'}
+   [C12] agent   : Hello Vikram Singh, a repair slot opened tomorrow, 11 am to 1 pm. Press 1 to accept or 2 to decline.
+   [C12] customer: (no answer)
+   [C13] agent   : Hello Anita Das, a repair slot opened tomorrow, 11 am to 1 pm. Press 1 to accept or 2 to decline.
+   [C13] customer: (pressed 1)
+   [C13] agent   : Your visit is booked. Thank you.
+
+=== Tomorrow's schedule ===
+
+Imran
+  9 to 11 am     Asha Rao         washing machine  confirmed
+  11 am to 1 pm  John Mathew      microwave        on_hold
+  2 to 4 pm      Farah Khan       AC               on_hold
+  4 to 6 pm      Rahul Bose       microwave        confirmed
+
+Kavya
+  9 to 11 am     Neha Joshi       AC               confirmed
+  11 am to 1 pm  Anita Das        geyser           confirmed
+  2 to 4 pm      Lakshmi Devi     AC               confirmed
+
+Suresh
+  9 to 11 am     Ravi Kumar       refrigerator     confirmed
+  11 am to 1 pm  Priya Nair       geyser           on_hold
+  2 to 4 pm      Deepak Shetty    refrigerator     on_hold
+  4 to 6 pm      Arjun Menon      water purifier   on_hold

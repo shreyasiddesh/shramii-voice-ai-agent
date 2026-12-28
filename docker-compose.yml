@@ -1,0 +1,13 @@
+services:
+  postgres:
+    image: postgres:16
+    environment: {POSTGRES_USER: voice, POSTGRES_PASSWORD: voice, POSTGRES_DB: voice}
+    ports: ["127.0.0.1:5432:5432"]
+  mongo:
+    image: mongo:7
+    ports: ["127.0.0.1:27017:27017"]
+  ollama:
+    image: ollama/ollama
+    ports: ["127.0.0.1:11434:11434"]
+    volumes: ["ollama:/root/.ollama"]
+volumes: {ollama: {}}

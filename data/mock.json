@@ -1,0 +1,296 @@
+{
+ "technicians": [
+  {
+   "id": "T1",
+   "name": "Imran"
+  },
+  {
+   "id": "T2",
+   "name": "Suresh"
+  },
+  {
+   "id": "T3",
+   "name": "Kavya"
+  }
+ ],
+ "customers": [
+  {
+   "id": "C01",
+   "name": "Asha Rao",
+   "phone": "+91-00000-00001"
+  },
+  {
+   "id": "C02",
+   "name": "Ravi Kumar",
+   "phone": "+91-00000-00002"
+  },
+  {
+   "id": "C03",
+   "name": "Meena Iyer",
+   "phone": "+91-00000-00003"
+  },
+  {
+   "id": "C04",
+   "name": "John Mathew",
+   "phone": "+91-00000-00004"
+  },
+  {
+   "id": "C05",
+   "name": "Priya Nair",
+   "phone": "+91-00000-00005"
+  },
+  {
+   "id": "C06",
+   "name": "Sanjay Gupta",
+   "phone": "+91-00000-00006"
+  },
+  {
+   "id": "C07",
+   "name": "Farah Khan",
+   "phone": "+91-00000-00007"
+  },
+  {
+   "id": "C08",
+   "name": "Deepak Shetty",
+   "phone": "+91-00000-00008"
+  },
+  {
+   "id": "C09",
+   "name": "Lakshmi Devi",
+   "phone": "+91-00000-00009"
+  },
+  {
+   "id": "C10",
+   "name": "Arjun Menon",
+   "phone": "+91-00000-00010"
+  },
+  {
+   "id": "C11",
+   "name": "Neha Joshi",
+   "phone": "+91-00000-00011"
+  },
+  {
+   "id": "C12",
+   "name": "Vikram Singh",
+   "phone": "+91-00000-00012"
+  },
+  {
+   "id": "C13",
+   "name": "Anita Das",
+   "phone": "+91-00000-00013"
+  },
+  {
+   "id": "C14",
+   "name": "Rahul Bose",
+   "phone": "+91-00000-00014"
+  }
+ ],
+ "visits": [
+  {
+   "id": "V01",
+   "customer": "C01",
+   "appliance": "washing machine",
+   "slot": "S1",
+   "technician": "T1"
+  },
+  {
+   "id": "V02",
+   "customer": "C02",
+   "appliance": "refrigerator",
+   "slot": "S1",
+   "technician": "T2"
+  },
+  {
+   "id": "V03",
+   "customer": "C03",
+   "appliance": "AC",
+   "slot": "S1",
+   "technician": "T3"
+  },
+  {
+   "id": "V04",
+   "customer": "C04",
+   "appliance": "microwave",
+   "slot": "S2",
+   "technician": "T1"
+  },
+  {
+   "id": "V05",
+   "customer": "C05",
+   "appliance": "geyser",
+   "slot": "S2",
+   "technician": "T2"
+  },
+  {
+   "id": "V06",
+   "customer": "C06",
+   "appliance": "washing machine",
+   "slot": "S2",
+   "technician": "T3"
+  },
+  {
+   "id": "V07",
+   "customer": "C07",
+   "appliance": "AC",
+   "slot": "S3",
+   "technician": "T1"
+  },
+  {
+   "id": "V08",
+   "customer": "C08",
+   "appliance": "refrigerator",
+   "slot": "S3",
+   "technician": "T2"
+  },
+  {
+   "id": "V09",
+   "customer": "C09",
+   "appliance": "AC",
+   "slot": "S4",
+   "technician": "T1"
+  },
+  {
+   "id": "V10",
+   "customer": "C10",
+   "appliance": "water purifier",
+   "slot": "S4",
+   "technician": "T2"
+  }
+ ],
+ "waiting_list": [
+  {
+   "id": "W1",
+   "customer": "C11",
+   "appliance": "AC",
+   "pref_slot": null,
+   "priority": 1
+  },
+  {
+   "id": "W2",
+   "customer": "C12",
+   "appliance": "refrigerator",
+   "pref_slot": null,
+   "priority": 2
+  },
+  {
+   "id": "W3",
+   "customer": "C13",
+   "appliance": "geyser",
+   "pref_slot": "S2",
+   "priority": 3
+  },
+  {
+   "id": "W4",
+   "customer": "C14",
+   "appliance": "microwave",
+   "pref_slot": null,
+   "priority": 4
+  }
+ ],
+ "scripts": {
+  "C01": {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Do you accept UPI payment?",
+    "The washing machine is not draining water",
+    "Near the SBI ATM on 2nd Cross",
+    "9 to 11 in the morning"
+   ]
+  },
+  "C02": {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "रिपेयर में कितना खर्च होगा?",
+    "फ्रिज ठंडा नहीं कर रहा है",
+    "हनुमान मंदिर के पास",
+    "सुबह नौ बजे",
+    "हाँ"
+   ]
+  },
+  "C03": {
+   "keys": [
+    "2"
+   ]
+  },
+  "C04": {
+   "keys": [
+    "7",
+    "7",
+    "7"
+   ]
+  },
+  "C05": {
+   "keys": []
+  },
+  "C06": {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Actually, I will not be home"
+   ]
+  },
+  "C07": {
+   "keys": [
+    "3"
+   ],
+   "replies": [
+    "AC is not cooling",
+    "Opposite the city library",
+    "Come sometime after lunch, maybe",
+    "not sure"
+   ]
+  },
+  "C08": {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "There is a burning smell from the fridge"
+   ]
+  },
+  "C09": {
+   "keys": [
+    "3"
+   ],
+   "replies": [
+    "AC is leaking water",
+    "Behind the metro station",
+    "Tomorrow 9 to 11",
+    "2 to 4"
+   ]
+  },
+  "C10": {
+   "keys": [
+    "1"
+   ],
+   "replies": [
+    "Do not call me again"
+   ]
+  },
+  "C11": {
+   "keys": [
+    "1"
+   ]
+  },
+  "C12": {
+   "keys": [
+    "2"
+   ]
+  },
+  "C13": {
+   "keys": [
+    "1"
+   ]
+  },
+  "C14": {
+   "keys": [
+    "1"
+   ]
+  }
+ }
+}

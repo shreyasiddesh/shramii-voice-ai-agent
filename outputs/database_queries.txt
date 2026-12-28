@@ -1,0 +1,58 @@
+SQL query: tomorrow's schedule by technician
+
+SELECT t.name AS technician, s.slot, c.name AS customer, v.appliance, s.status, s.reason
+FROM schedule s
+JOIN technicians t USING (technician_id)
+JOIN visits v USING (visit_id)
+JOIN customers c USING (customer_id)
+WHERE s.visit_date = %s AND s.status <> 'cancelled'
+ORDER BY t.name, s.slot;
+
+
+Imran
+  9 to 11 am     Asha Rao         washing machine  confirmed
+  11 am to 1 pm  John Mathew      microwave        on_hold
+  2 to 4 pm      Farah Khan       AC               on_hold
+  4 to 6 pm      Rahul Bose       microwave        confirmed
+
+Kavya
+  9 to 11 am     Neha Joshi       AC               confirmed
+  11 am to 1 pm  Anita Das        geyser           confirmed
+  2 to 4 pm      Lakshmi Devi     AC               confirmed
+
+Suresh
+  9 to 11 am     Ravi Kumar       refrigerator     confirmed
+  11 am to 1 pm  Priya Nair       geyser           on_hold
+  2 to 4 pm      Deepak Shetty    refrigerator     on_hold
+  4 to 6 pm      Arjun Menon      water purifier   on_hold
+
+Double-booking test: book technician T1 twice in the same slot
+  Blocked by PostgreSQL: duplicate key value violates unique constraint "one_booking_per_technician_slot"
+
+MongoDB: one saved document (extractions)
+{
+  "customer_id": "C01",
+  "visit_id": "V01",
+  "model": "rules",
+  "data": {
+    "problem": "The washing machine is not draining water",
+    "landmark": "Near the SBI ATM on 2nd Cross",
+    "preferred_slot": "S1",
+    "preferred_day": "unspecified",
+    "time_certainty": "clear",
+    "language": "en"
+  },
+  "flags": [],
+  "open_questions": [],
+  "error": null,
+  "created_at": "2026-12-28 06:08:57.360000"
+}
+
+MongoDB query: db.decision_logs.find({sent_to_human: true})
+  C02  normal  Question not in the FAQ: रिपेयर में कितना खर्च होगा?
+  C04  normal  Three invalid key presses: phone menu is not working for this customer
+  C05  normal  No answer after two attempts: visit is unconfirmed
+  C06  normal  Said they will not be home: technician is not sent until a new time is agreed
+  C07  normal  Preferred time is still vague after one follow-up
+  C08  urgent  Safety risk reported (burning, smoke, spark or gas): a person must call now
+  C10  normal  Customer asked not to be called again: confirm by message, never by phone
